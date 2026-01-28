@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SDIHS E-Portfolio</title>
+
+<style>
+/* HEADER & FOOTER */
+header, footer {
+    background: skyblue;
+    color: black;
+    text-align: center;
+    padding: 15px;
+}
+
+/* TOP NAV */
+ul.nav {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+}
+
+ul.nav li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+ul.nav li a:hover {
+    background-color: #dddddd;
+    color: black;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    min-height: 100%;
+}
+
+/* SIDEBAR */
+nav.sidebar {
+    width: 220px;
+    background: #ebebe6;
+    padding: 20px;
+}
+
+nav.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav.sidebar li {
+    margin-bottom: 12px;
+}
+
+nav.sidebar a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* MAIN CONTENT */
+main#content {
+    flex: 1;
+    padding: 20px;
+    background: #f8f8f8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SDIHS</h1>
+    <h2>Santo Domingo Integrated High School</h2>
+    <p>Barangay Santo Domingo, Santa Rosa City, Laguna</p>
+</header>
+
+<!-- TOP NAV -->
+<ul class="nav">
+    <li><a href="e-portfolio.html">Home</a></li>
+    <li><a onclick="loadContent('first')">First Quarter</a></li>
+    <li><a onclick="loadContent('second')">Second Quarter</a></li>
+    <li><a onclick="openFacebook()">About</a></li>
+</ul>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <nav class="sidebar">
+        <ul>
+            <li><a onclick="loadContent('home')">School Profile</a></li>
+            <li><a onclick="loadContent('shs')">SHS</a></li>
+            <li><a onclick="loadContent('jhs')">JHS</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main id="content">
+        <h2>Welcome SDIHS!</h2>
+        <p>
+            Batang Santo likas na mabait, matalino, at aktibo!<br>
+            A place for talented students!
+        </p>
+    </main>
+
+</div>
+
+<footer>
+    melegritojeanelle5@gmail.com | 09542352385
+</footer>
+
+<script>
+// Opens Facebook account in a new tab
+function openFacebook() {
+    window.open("https://www.facebook.com/jeanelle.rosem", "_blank");
+}
+
+function loadContent(section) {
+    let content = document.getElementById("content");
+
+    if (section === "home") {
+        content.innerHTML = `
+            <h2>School Profile</h2>
+
+
+
+
+<p Double black;text-align:center;font-family: freestyle script;color:black; border:10px black;font-size:300%;background-color: black;font-size:150%; background-color:blue;"><mark>MISSION</mark</p><p style="font-size:300%"</p>
+
+<p style="border:10px Double black;text-align:center;font-family:COOPER;color:black;font-size:150%; background-color:skyblue;">
+To protect and promote the right of every Filipino to quality, equitability culture-based, and complete basic education where:
+students learn in a child-friendly, gender-sensitive, safe and motivating environment teachers facilitate learning and contstantly nurture every learner administrators and staff, as stewards of the institution, ensure an enabling and supportive environment for effective learning to happen family, community, and other stakeholders are actively engaged and share responsibility for developing life-long learners.</p> 
+
+
+<p Double black;text-align:center;font-family:COOPER;color:black;font-size:150%;background-color: blue;"><mark>VISION</mark</p><p style="font-size:300%"</p>
+
+<p style="border:10px Double blue;text-align:center;font-family:COOPER;color:black;font-size:150%; background-color:skyblue;"> We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potencial and contribute meaningfulli rebuilding the nation
+as a learner-centered public institution. The Department of Education continously improves itself to better serve its stakeholders.</p>
+
+
+<p Double blue;text-align:center;font-family:COOPER;color:blue;font-size:150%;background-color: skyblue;"><mark>CORE VALUES</mark</p><p style="font-size:300%"</p>
+
+
+<h1 style="border:10px Dashed black;text-align:center;font-family:COOPER;color:black;font-size:150%;background-color: skyblue;">Maka-Diyos</h1>
+
+<p style="border:10px Double black;text-align:center;font-family:COOPER;color: black;font-size:150%; background-color:skyblue;">Maka-Tao</p>
+
+
+<p style="border:10px dotted black;text-align:center;font-family:COOPER;color:black;font-size:150%; background-color:skyblue;">Maka-Kalikasan</p>
+
+<p style="border:10px dotted black;text-align:center;font-family:COOPER;color:black;font-size:150%; background-color:skyblue;">Makabansa</p>
+
+
+
+        `;
+    }
+
+    else if (section === "first") {
+        content.innerHTML = `
+            <h2>FIRST GRADING PERIOD</h2>
+            <p><a href="Jeanelle.html">School Profile</a></p>
+            <p><a href="digital arts.jpg">Digital Arts</a></p>
+            <p><a href="PT1ICT.html">Performance Task 1</a></p>
+            <p><a href="Pt 2.html">Performance Task 2</a></p>
+        `;
+    }
+
+    else if (section === "second") {
+        content.innerHTML = `
+            <h2>SECOND GRADING PERIOD</h2>
+            <p><a href="A1Imagemaps.html">Image Maps</a></p>
+            <p><a href="e-portfolio.html">E-Portfolio</a></p>
+            <p><a href="A3Q2.html">List</a></p>
+            <p><a href="A4Q2.html">Table</a></p>
+        `;
+    }
+
+    else if (section === "shs") {
+        content.innerHTML = `
+            
+<h3> SHS TEACHERS</h3>
+<p>MARINETH PULIDO</p>
+
+<p>ANABEL CLEMENTE</p>
+<p>JOCELYN M. PASOL</p>
+<p>CRISTINE F. GERMINA</p>
+<p>OFELIA S. FRANCO</p>
+<p>JENNALYN R. ADATO</p>
+<p>THELMA R. LINDO</p>
+<p>SHELLA MAE V. MARAVILLA</p>
+<p>RICHARD R. TUBILLO</p>
+<p>JOSIE A. SOLLORANO</p>
+<p>JONNADEL SARSABA</p>
+<p>MIRAQUEL A. EMPERADOR </p>
+<p>JOSEPH TRAJANO.</p>
+
+
+
+        `;
+    }
+
+    else if (section === "jhs") {
+        content.innerHTML = `
+            <h2>HOLOGRAM MEMBERS</h2>
+            <p>Ma. Luiza Gose</p>
+            <p>Rhian Lopernis</p>
+            <p>Andrei Riosa</p>
+            <p>Eli Jane De Leon</p>
+            <p>Louie Angel Paralejas</p>
+            <p>Jhon Ruan Rodriguez</p>
+        `;
+    }
+}
+</script>
+
+</body>
+</html>
